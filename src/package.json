@@ -1,0 +1,14 @@
+{
+  "name": "tp1_spt3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.mjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Romero H. Ariel M.",
+  "license": "ISC",
+  "dependencies": {
+    "picocolors": "1.1.1"
+  }
+}
